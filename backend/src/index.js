@@ -64,6 +64,11 @@ app.get('/health', (req, res) => {
   res.json({ status: 'ok', uptime: process.uptime(), timestamp: new Date().toISOString() });
 });
 
+// Alias bajo /api para herramientas de monitoreo que esperan el prefijo /api
+app.get('/api/health', (req, res) => {
+  res.json({ status: 'ok', uptime: process.uptime(), timestamp: new Date().toISOString() });
+});
+
 const PORT = process.env.PORT || 5000;
 
 if (require.main === module) {
