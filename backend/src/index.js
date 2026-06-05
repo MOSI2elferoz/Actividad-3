@@ -43,7 +43,8 @@ const authLimiter = rateLimit({
   message: { error: 'Demasiados intentos de autenticacion, intenta mas tarde' }
 });
 
-app.use('/api', apiLimiter);
+// TEMP: deshabilitado para depuracion local
+// app.use('/api', apiLimiter);
 
 // --- Routes ---
 const authRoutes = require('./routes/auth');
@@ -51,7 +52,7 @@ const userRoutes = require('./routes/users');
 const projectRoutes = require('./routes/projects');
 const taskRoutes = require('./routes/tasks');
 
-app.use('/api/auth', authLimiter, authRoutes);
+app.use('/api/auth', authRoutes);
 app.use('/api/users', userRoutes);
 app.use('/api/projects', projectRoutes);
 app.use('/api/tasks', taskRoutes);
