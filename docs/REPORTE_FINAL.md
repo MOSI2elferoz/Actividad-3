@@ -12,7 +12,7 @@
 
 | Entregable | Enlace |
 |---|---|
-| Repositorio público de Git | `https://github.com/<usuario>/syncflow-actividad-3` *(pegar URL real tras hacer push)* |
+| Repositorio público de Git | https://github.com/MOSI2elferoz/Actividad-3 |
 | Video de presentación (Google Drive / YouTube, modo público) | `https://...` *(pegar URL real tras subir)* |
 
 > Importante: ambos enlaces deben estar en **modo público** antes de la entrega.
@@ -391,7 +391,7 @@ git log --oneline -2
 
 ## 5.7 Repositorio público
 
-URL: `https://github.com/<usuario>/syncflow-actividad-3`
+URL: https://github.com/MOSI2elferoz/Actividad-3
 
 El repo expone públicamente:
 - 6 ramas (`main`, `develop`, 4 `feature/*`).

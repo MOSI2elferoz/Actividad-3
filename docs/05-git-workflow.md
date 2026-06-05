@@ -26,7 +26,7 @@ git commit -m "chore: initial import from Proyecto 1 (Sistema de Gestion de Proy
 git branch develop
 
 # 3. Crear el repositorio remoto en GitHub (vacío, sin README) y vincularlo
-git remote add origin https://github.com/<usuario>/syncflow-actividad-3.git
+git remote add origin https://github.com/MOSI2elferoz/Actividad-3.git
 
 # 4. Publicar ambas ramas y los tags
 git push -u origin main
@@ -207,11 +207,9 @@ git reset --hard fe81bad   # vuelve al commit inicial (DESTRUCTIVO)
 
 ## 5.6 Repositorio público en GitHub
 
-**URL del repositorio:** `https://github.com/<usuario>/syncflow-actividad-3`
+**URL del repositorio:** https://github.com/MOSI2elferoz/Actividad-3
 
-(Pendiente de actualizar con la URL real una vez creado el repositorio en GitHub.)
-
-### Pasos para publicarlo
+### Pasos seguidos para publicarlo
 
 1. Iniciar sesión en https://github.com .
 2. Clic en **+ → New repository**.
@@ -221,7 +219,7 @@ git reset --hard fe81bad   # vuelve al commit inicial (DESTRUCTIVO)
 6. Crear el repo.
 7. En esta máquina, ejecutar:
    ```bash
-   git remote add origin https://github.com/<usuario>/syncflow-actividad-3.git
+   git remote add origin https://github.com/MOSI2elferoz/Actividad-3.git
    git push -u origin main
    git push -u origin develop
    git push origin feature/auth-backend
